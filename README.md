@@ -1,5 +1,5 @@
-# Luma 1.13
-
+# Luma 
+# BY https://t.me/vampcustle
 Неофициальный клиент SoundCloud для Windows x64. Luma открывает веб-интерфейс SoundCloud в WebView2 и добавляет оформление Liquid Glass, обои, управление окном и интеграцию с Discord.
 
 ## Быстрый старт
